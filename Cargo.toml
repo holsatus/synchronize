@@ -1,0 +1,20 @@
+[package]
+name = "synchronize"
+version = "0.2.0"
+edition = "2024"
+
+[features]
+no-cache-pad = ["maitake-sync/no-cache-pad"]
+
+[dependencies]
+maitake-sync = { version = "0.2.1", default-features = false }
+critical-section = "1.2.0"
+portable-atomic = "1.13.1"
+pin-project = "1.1.11"
+heapless = "0.9.2"
+mutex = "1.0.2"
+
+[dev-dependencies]
+futures = "0.3.32"
+futures-executor = "0.3.32"
+critical-section = { version = "1.2.0", features = ["std"] }
